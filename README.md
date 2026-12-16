@@ -53,7 +53,6 @@ The front end runs on http://localhost:5173 and the API on the port in `.env` (5
 
 Browse Home & Living, search for items, open a listing to bid or make an offer, and add listings to your watchlist or the compare tray. Sign in with the test user created by `npm run seed`, or create an account.
 
-![Screenshot of the Home & Living page](docs/screenshot.png)
 <!-- TODO: add a screenshot at docs/screenshot.png -->
 
 ## My role
