@@ -21,6 +21,7 @@ import Navbar from './components/Navbar.jsx';
 import Footer from './components/Footer.jsx';
 import CompareProvider from './components/CompareProvider.jsx';
 import AuthProvider from './components/AuthProvider.jsx';
+import BackendStatusModal from './components/BackendStatusModal.jsx';
 
 const mobileQuery = '(max-width: 768px)';
 
@@ -120,6 +121,8 @@ const App = () => {
                 </Routes>
 
                 <Footer />
+
+                <BackendStatusModal />
 
                 {showLoginSheet && (
                     <Login asSheet={true} />
